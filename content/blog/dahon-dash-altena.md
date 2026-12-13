@@ -50,7 +50,7 @@ The buying process was pretty straightforward, just a couple emails and the bike
 
 ## Disassembly
 
-The disassembly process was pretty straightforward. I got mostly everything off within 30 minutes. The hinges were a bit difficult to tke apart because the lock screws were very badly overtightened and seized. Luckily I didn't actually need to dismantle the hinges since the folded frame was able to *just* barely fit inside the suitcase.
+The disassembly process was pretty straightforward. I got mostly everything off within 30 minutes. The hinges were a bit difficult to take apart because the lock screws were very badly overtightened and seized. Luckily I didn't actually need to dismantle the hinges since the folded frame was able to *just* barely fit inside the suitcase.
 
 [![Parts in suitcase](/dash-altena-suitcase.jpg)](/dash-altena-suitcase.jpg)
 [![Packed suitcase](/suitcase-packed.jpg)](/suitcase-packed.jpg)

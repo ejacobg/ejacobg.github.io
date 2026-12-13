@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 02 Oct 2023 14:24:53 -0700</lastBuildDate>
+			<lastBuildDate>Thu, 26 Nov 2026 10:55:25 -0800</lastBuildDate>
 		
 			<atom:link href="https://ejacobg.com/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AIP-160</title>
+				<link>https://ejacobg.com/projects/aip-160/</link>
+				<pubDate>Thu, 26 Nov 2026 10:55:25 -0800</pubDate>
+				<guid>https://ejacobg.com/projects/aip-160/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.manning.com/books/api-design-patterns&#34;&gt;&lt;em&gt;API Design Patterns&lt;/em&gt;&lt;/a&gt; by JJ Geewax has been in my collection for a while now, and I&amp;rsquo;ve just gotten around to reading it. Admittedly, most of the patterns described in the book are beyond my use cases right now, but for the things that were, I think that the advice given was both sound and practical.&lt;/p&gt;&#xA;&lt;p&gt;A quick rundown of the ideas that I found most valuable:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Strings as identifiers (optionally as &lt;a href=&#34;https://www.crockford.com/base32.html&#34;&gt;Base 32&lt;/a&gt; for URL-safety)&lt;/li&gt;&#xA;&lt;li&gt;Pagination tokens (&lt;a href=&#34;https://google.aip.dev/158&#34;&gt;AIP-158&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;Batch endpoints returning items in the same order they were requested&lt;/li&gt;&#xA;&lt;li&gt;A standardized error format (&lt;a href=&#34;https://google.aip.dev/193&#34;&gt;AIP-193&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;Field masks&amp;rdquo; for specifying particular fields to operate on (&lt;a href=&#34;https://google.aip.dev/161&#34;&gt;AIP-161&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;However, what stuck with me the most was the idea of a &lt;strong&gt;DSL for applying custom filters&lt;/strong&gt; (&lt;a href=&#34;https://google.aip.dev/160&#34;&gt;AIP-160&lt;/a&gt;). I always thought implementing your own language was more of an educational exercise rather than something that&amp;rsquo;ll show up in more common tasks like API design.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Pastebin</title>
 				<link>https://ejacobg.com/projects/pastebin/</link>
